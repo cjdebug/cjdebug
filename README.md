@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hi there, I'm Chanuka 👋
 
-<!--
-**cjdebug/cjdebug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CS Student @ SLIIT City Uni (2nd Year)  
+💻 Interested in Web Design & Java  
+🚀 Learning by building and solving real problems  
 
-Here are some ideas to get you started:
+I enjoy building clean, user-focused applications and improving my skills through hands-on projects.  
+This GitHub is where I share my learning journey, including personal projects and university work across different technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Goals
+- Improve my development skills step by step  
+- Build meaningful and practical projects  
+- Prepare for a software engineering internship
+  
+---
+
+### What you'll find here
+- Web development projects  
+- Java applications  
+- University assignments and experiments  
+
