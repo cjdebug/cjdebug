@@ -1,7 +1,7 @@
 ### Hi there, I'm Chanuka 👋
 
 🎓 CS Student @ SLIIT City Uni (2nd Year)  
-💻 Interested in Web Design & Java  
+💻 Interested in Web Development & Java  
 🚀 Learning by building and solving real problems  
 
 I enjoy building clean, user-focused applications and improving my skills through hands-on projects.  
