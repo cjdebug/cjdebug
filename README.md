@@ -1,23 +1,28 @@
-### Hi there, I'm Chanuka 👋
+# Hey, I'm Chanuka 👋
 
-🎓 CS Student @ SLIIT City Uni (2nd Year)  
-💻 Interested in Web Development & Java  
-🚀 Learning by building and solving real problems  
+`Computer Science Student` • `Developer` • `Curious by default`
 
-I enjoy building clean, user-focused applications and improving my skills through hands-on projects.  
-This GitHub is where I share my learning journey, including personal projects and university work across different technologies.
+I write code, break things, figure out why they broke, and occasionally build something pretty cool along the way.
+
+I'm a Computer Science student at **SLIIT City Uni, Sri Lanka**, with a growing interest in software engineering, backend development, and artificial intelligence.
+
+I like understanding how things work under the hood. Sometimes that means building an application. Sometimes it means spending three hours figuring out why a single line of code doesn't work.
+
+Both count as progress.
+
+### ⚡ Currently
+
+- Building things that challenge what I already know.
+- Diving deeper into Python and backend development.
+- Exploring AI, cybersecurity, and whatever catches my curiosity.
+- Looking for opportunities to grow as a software engineer.
+
+### 🐛 Why cjdebug?
+
+Because writing the code is only half the story.
 
 ---
 
-### Goals
-- Improve my development skills step by step  
-- Build meaningful and practical projects  
-- Prepare for a software engineering internship
-  
----
-
-### What you'll find here
-- Web development projects  
-- Java applications  
-- University assignments and experiments  
-
+<p align="center">
+  <i>Still learning. Still building. Still debugging.</i>
+</p>
