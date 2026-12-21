@@ -6,10 +6,6 @@ I write code, break things, figure out why they broke, and occasionally build so
 
 I'm a Computer Science student at **SLIIT City Uni, Sri Lanka**, with a growing interest in software engineering, backend development, and artificial intelligence.
 
-I like understanding how things work under the hood. Sometimes that means building an application. Sometimes it means spending three hours figuring out why a single line of code doesn't work.
-
-Both count as progress.
-
 ### ⚡ Currently
 
 - Building things that challenge what I already know.
@@ -20,9 +16,3 @@ Both count as progress.
 ### 🐛 Why cjdebug?
 
 Because writing the code is only half the story.
-
----
-
-<p align="center">
-  <i>Still learning. Still building. Still debugging.</i>
-</p>
