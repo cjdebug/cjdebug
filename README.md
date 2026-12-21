@@ -1,4 +1,4 @@
-# Hey, I'm Chanuka 👋
+## Hey, I'm Chanuka 👋
 
 `Computer Science Student` • `Developer` • `Curious by default`
 
